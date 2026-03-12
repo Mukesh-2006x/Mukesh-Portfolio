@@ -545,6 +545,7 @@ export default function App() {
           <div style={{ display:'flex', justifyContent:'center', gap:12, flexWrap:'wrap', marginBottom:40 }}>
             <a className="social-a" href="https://www.linkedin.com/in/mukesh-s-861a67326" target="_blank" rel="noreferrer">💼 LINKEDIN</a>
             <a className="social-a" href="https://github.com/Mukesh-2006x/" target="_blank" rel="noreferrer">🐙 GITHUB</a>
+            <a className="social-a" href="https://drive.google.com/file/d/1JjhLpDgTdXccPXKlNv0WgbASmbFFUnRH/view?usp=sharing" target="_blank" rel="noreferrer">🐙 Download Resume</a>
           </div>
           <button className="btn-primary" style={{ fontSize:12, padding:'16px 48px' }} onClick={()=>window.location.href='mailto:mukesh2006xorg@gmail.com'}>
             INITIATE CONTACT →
