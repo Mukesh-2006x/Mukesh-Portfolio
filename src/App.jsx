@@ -474,34 +474,7 @@ export default function App() {
         </div>
       </section>
 
-      {/* ── RESEARCH ── */}
-      <section id="research" style={{ borderTop:`1px solid ${BORDER}` }}>
-        <div style={{ maxWidth:1200, margin:'0 auto', padding:'100px 6% 80px' }}>
-          <SectionHead num="03" tag="RESEARCH" title="RESEARCH" />
-          <div style={{ display:'grid', gridTemplateColumns:'1fr 1px 1fr', gap:'0 40px' }}>
-            {/* Papers */}
-            <div>
-              <div style={{ display:'flex', alignItems:'center', gap:12, marginBottom:24 }}>
-                <div style={{ width:8, height:8, borderRadius:'50%', background:'#4a9eff', boxShadow:'0 0 8px #4a9eff' }} />
-                <span style={{ fontFamily:MONO, fontSize:11, letterSpacing:'0.2em', color:'#4a9eff', textTransform:'uppercase' }}>Papers Published</span>
-                <span style={{ fontFamily:BEBAS, fontSize:20, color:'#4a9eff', marginLeft:4 }}>{PAPERS.length}</span>
-              </div>
-              {PAPERS.length>0 ? PAPERS.map((p,i)=><ResearchCard key={i} item={p} i={i} type="paper"/>) : <div style={{ fontFamily:MONO, fontSize:10, color:'#2d3748', letterSpacing:'0.12em', padding:'18px 0', borderLeft:`2px solid ${BORDER}`, paddingLeft:16 }}>— NONE YET —</div>}
-            </div>
-            {/* divider */}
-            <div style={{ background:BORDER, width:1 }} />
-            {/* Patents */}
-            <div>
-              <div style={{ display:'flex', alignItems:'center', gap:12, marginBottom:24 }}>
-                <div style={{ width:8, height:8, borderRadius:'50%', background:YELLOW, boxShadow:`0 0 8px ${YELLOW}` }} />
-                <span style={{ fontFamily:MONO, fontSize:11, letterSpacing:'0.2em', color:YELLOW, textTransform:'uppercase' }}>Patents</span>
-                <span style={{ fontFamily:BEBAS, fontSize:20, color:YELLOW, marginLeft:4 }}>{PATENTS.length}</span>
-              </div>
-              {PATENTS.length>0 ? PATENTS.map((p,i)=><ResearchCard key={i} item={p} i={i} type="patent"/>) : <div style={{ fontFamily:MONO, fontSize:10, color:'#2d3748', letterSpacing:'0.12em', padding:'18px 0', borderLeft:`2px solid ${BORDER}`, paddingLeft:16 }}>— NONE YET —</div>}
-            </div>
-          </div>
-        </div>
-      </section>
+ 
 
       {/* ── PROJECTS ── */}
       <section id="projects" style={{ background:BG2, borderTop:`1px solid ${BORDER}` }}>
